@@ -19,6 +19,7 @@ Data Science enthusiast building machine learning models and full-stack web appl
 
 ## 🚀 Featured Projects
 
+- **[AI Resume Screening](https://github.com/iAamir110/ai-resume-screening)** — Explainable, fairness-aware resume screening platform blending SentenceTransformers semantic matching with an ML classifier and SHAP explanations. Built with FastAPI and SQLAlchemy.
 - **[WorkSpace](https://github.com/iAamir110/AJAIA-WORKSPACE)** — Collaborative document editor with rich-text editing, autosave, file import (TXT/Markdown/DOCX), and owner/editor/viewer sharing. Built with FastAPI, Jinja2, Quill.js, and SQLAlchemy.
 - **[Smart Healthcare Risk Prediction](https://github.com/iAamir110/Smart_HealthCare_Risk_Predication)** — Cardio disease risk classification using a Random Forest model.
 - **[Employee Salary Prediction](https://github.com/iAamir110/Employee-Salary-Prediction-using-Random-Foreset-Regressor)** — End-to-end ML solution with EDA, three tuned models, and a Streamlit web app.
