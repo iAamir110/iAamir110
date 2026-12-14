@@ -32,9 +32,9 @@ Data Science enthusiast building machine learning models and full-stack web appl
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iAamir110&layout=compact&theme=tokyonight&hide_border=true)
 
-## 🏆 GitHub Trophies
+## 🔥 Contribution Streak
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=iAamir110&theme=tokyonight&no-frame=true&row=1&column=6)
+![GitHub Streak](https://streak-stats.demolab.com/?user=iAamir110&theme=tokyonight&hide_border=true)
 
 ## 🌱 Currently
 
